@@ -1,10 +1,15 @@
 APT Threat Hunting in the Healthcare Sector
 
-**Author:** Ibrahim Fayomi
-**Type:** Threat Intelligence and Threat Hunting
-**Sector Focus:** Healthcare / Public Health
-**Framework:** MITRE ATT&CK Enterprise
-**Tools Used:** MITRE ATT&CK Navigator, HIPAA Journal, SOCRadar
+## Project Information
+
+- Author: Ibrahim Fayomi  
+- Type: Threat Intelligence and Threat Hunting  
+- Sector Focus: Healthcare / Public Health  
+- Framework: MITRE ATT&CK Enterprise  
+- Tools Used:  
+  - MITRE ATT&CK Navigator  
+  - HIPAA Journal  
+  - SOCRadar
 
 ---
 
