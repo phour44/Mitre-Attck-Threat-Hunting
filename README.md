@@ -1,4 +1,4 @@
-![COLOR SET UP IN LAYER CONTROL TO MAP TTPs OF APT41](https://github.com/user-attachments/assets/2e90a378-69ad-4676-94d3-788a17e61f9b)# APT Threat Hunting in the Healthcare Sector
+APT Threat Hunting in the Healthcare Sector
 
 **Author:** Ibrahim Fayomi
 **Type:** Threat Intelligence and Threat Hunting
